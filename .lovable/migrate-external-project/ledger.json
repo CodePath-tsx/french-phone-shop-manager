@@ -1,0 +1,54 @@
+{
+  "source": "code-archive",
+  "capabilities": [
+    {
+      "capability": "TanStack Start web application and all shop-management routes",
+      "source": "Phone-Shop-taadylt/src",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Copy source, install dependencies, and verify every route."
+    },
+    {
+      "capability": "Browser-persisted offline shop records",
+      "source": "Zustand localStorage store; no record export supplied",
+      "outcome": "preserve compatible offline storage",
+      "status": "pending_records",
+      "next_action": "Existing records are not present in the archive; request a JSON backup after preview if needed."
+    },
+    {
+      "capability": "Local user accounts and role permissions",
+      "source": "Browser store and Electron SQLite",
+      "outcome": "preserve source offline accounts",
+      "status": "in_progress",
+      "next_action": "Verify setup, sign-in and permissions; no user export supplied."
+    },
+    {
+      "capability": "Electron desktop shell, SQLite and thermal printing",
+      "source": "electron/, electron-builder.yml, better-sqlite3",
+      "outcome": "preserve",
+      "status": "code_only",
+      "next_action": "Desktop binaries and physical printers require verification on the user's computer."
+    },
+    {
+      "capability": "Product images and application icons",
+      "source": "assets/ and product image data URLs",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Copy referenced icons and preserve product image import/export."
+    },
+    {
+      "capability": "External providers, public endpoints, schedules and secrets",
+      "source": "Inspection found none beyond optional Electron IPC",
+      "outcome": "not_applicable",
+      "status": "verified_by_inspection",
+      "next_action": "None."
+    },
+    {
+      "capability": "Requested JSON restore, product barcode printing, French-only UI, unified exact finance and responsive inputs",
+      "source": "User request",
+      "outcome": "change",
+      "status": "in_progress",
+      "next_action": "Implement and exercise representative workflows in the running app."
+    }
+  ]
+}

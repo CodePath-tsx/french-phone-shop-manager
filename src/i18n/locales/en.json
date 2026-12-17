@@ -1,0 +1,104 @@
+{
+  "app": { "name": "ManagByte", "tagline": "ERP · POS" },
+  "nav": {
+    "pos": "POS",
+    "sales": "Sales History",
+    "products": "Products",
+    "categories": "Categories",
+    "stock": "Stock",
+    "movements": "Stock Movement",
+    "expenses": "Expenses",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "reports": "Reports",
+    "users": "Users",
+    "settings": "Settings",
+    "license": "License",
+    "dashboard": "Dashboard",
+    "spareParts": "Spare Parts",
+    "repair": "Repair",
+    "flash": "Flash / Decode"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "logout": "Logout",
+    "activate": "Activate",
+    "close": "Close",
+    "print": "Print",
+    "new": "New"
+  },
+  "auth": {
+    "login": "Login",
+    "username": "Username",
+    "password": "Password",
+    "remember": "Remember me",
+    "invalid": "Invalid username or password",
+    "disabled": "This account is disabled"
+  },
+  "theme": { "light": "Light", "dark": "Dark", "auto": "Auto" },
+  "notifications": { "title": "Notifications", "empty": "No notifications", "clear": "Clear all" },
+  "repair": {
+    "title": "Repair",
+    "new": "New Repair",
+    "status": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
+  "flash": {
+    "title": "Flash / Decode",
+    "new": "New Service",
+    "status": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "type": {
+      "flash": "Flash",
+      "decode": "Decode"
+    }
+  },
+  "spareParts": {
+    "title": "Spare Parts",
+    "new": "New Part",
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock"
+  },
+  "stock": {
+    "title": "Stock",
+    "value": "Stock Value",
+    "retail": "Retail Value",
+    "low": "Low Stock",
+    "out": "Out of Stock",
+    "total": "Total Products"
+  },
+  "settings": {
+    "title": "Settings",
+    "desc": "Configure your business preferences",
+    "company": "Company",
+    "companyName": "Company Name",
+    "currency": "Currency",
+    "language": "Language",
+    "taxPct": "Tax %",
+    "appearance": "Appearance & Printer",
+    "theme": "Theme",
+    "printerSize": "Printer Size",
+    "backup": "Backup & Restore",
+    "export": "Export Backup",
+    "restore": "Restore",
+    "backupNote": "Backup saves the entire database locally (JSON). The Electron version exports a compressed SQLite file.",
+    "saved": "Settings saved",
+    "backupDone": "Backup downloaded",
+    "restoreDone": "Restored — reloading",
+    "restoreError": "Invalid file"
+  }
+}

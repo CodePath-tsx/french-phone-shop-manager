@@ -1,0 +1,104 @@
+{
+  "app": { "name": "ManagByte", "tagline": "ERP · POS" },
+  "nav": {
+    "pos": "Point de Vente",
+    "sales": "Historique des Ventes",
+    "products": "Produits",
+    "categories": "Catégories",
+    "stock": "Stock",
+    "movements": "Mouvement de Stock",
+    "expenses": "Dépenses",
+    "customers": "Clients",
+    "suppliers": "Fournisseurs",
+    "reports": "Rapports",
+    "users": "Utilisateurs",
+    "settings": "Paramètres",
+    "license": "Licence",
+    "dashboard": "Tableau de bord",
+    "spareParts": "Pièces de rechange",
+    "repair": "Réparation",
+    "flash": "Flash / Décodage"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "search": "Rechercher",
+    "logout": "Déconnexion",
+    "activate": "Activer",
+    "close": "Fermer",
+    "print": "Imprimer",
+    "new": "Nouveau"
+  },
+  "auth": {
+    "login": "Connexion",
+    "username": "Nom d'utilisateur",
+    "password": "Mot de passe",
+    "remember": "Se souvenir de moi",
+    "invalid": "Nom d'utilisateur ou mot de passe invalide",
+    "disabled": "Ce compte est désactivé"
+  },
+  "theme": { "light": "Clair", "dark": "Sombre", "auto": "Auto" },
+  "notifications": { "title": "Notifications", "empty": "Aucune notification", "clear": "Tout effacer" },
+  "repair": {
+    "title": "Réparation",
+    "new": "Nouvelle réparation",
+    "status": {
+      "pending": "En attente",
+      "in_progress": "En cours",
+      "completed": "Terminé",
+      "delivered": "Livré",
+      "cancelled": "Annulé"
+    }
+  },
+  "flash": {
+    "title": "Flash / Décodage",
+    "new": "Nouveau service",
+    "status": {
+      "pending": "En attente",
+      "in_progress": "En cours",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    },
+    "type": {
+      "flash": "Flash",
+      "decode": "Décodage"
+    }
+  },
+  "spareParts": {
+    "title": "Pièces de rechange",
+    "new": "Nouvelle pièce",
+    "lowStock": "Stock bas",
+    "outOfStock": "Rupture de stock"
+  },
+  "stock": {
+    "title": "Stock",
+    "value": "Valeur du stock",
+    "retail": "Valeur de vente",
+    "low": "Stock bas",
+    "out": "Rupture",
+    "total": "Total produits"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "desc": "Configurer les préférences de votre entreprise",
+    "company": "Entreprise",
+    "companyName": "Nom de l'entreprise",
+    "currency": "Devise",
+    "language": "Langue",
+    "taxPct": "TVA %",
+    "appearance": "Apparence & Impression",
+    "theme": "Thème",
+    "printerSize": "Format d'impression",
+    "backup": "Sauvegarde & Restauration",
+    "export": "Exporter la sauvegarde",
+    "restore": "Restaurer",
+    "backupNote": "La sauvegarde enregistre l'intégralité de la base de données localement (JSON). La version Electron exporte un fichier SQLite compressé.",
+    "saved": "Paramètres enregistrés",
+    "backupDone": "Sauvegarde téléchargée",
+    "restoreDone": "Restauration terminée — rechargement en cours",
+    "restoreError": "Fichier invalide"
+  }
+}

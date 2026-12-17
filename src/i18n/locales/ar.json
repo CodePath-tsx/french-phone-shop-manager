@@ -1,0 +1,104 @@
+{
+  "app": { "name": "ManagByte", "tagline": "ERP · POS" },
+  "nav": {
+    "pos": "نقطة البيع",
+    "sales": "سجل المبيعات",
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "stock": "المخزون",
+    "movements": "حركة المخزون",
+    "expenses": "المصاريف",
+    "customers": "العملاء",
+    "suppliers": "الموردون",
+    "reports": "التقارير",
+    "users": "المستخدمون",
+    "settings": "الإعدادات",
+    "license": "الترخيص",
+    "dashboard": "لوحة التحكم",
+    "spareParts": "قطع الغيار",
+    "repair": "الإصلاح",
+    "flash": "فلاش / ديكوداج"
+  },
+  "actions": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "add": "إضافة",
+    "search": "بحث",
+    "logout": "تسجيل الخروج",
+    "activate": "تفعيل",
+    "close": "إغلاق",
+    "print": "طباعة",
+    "new": "جديد"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "remember": "تذكرني",
+    "invalid": "اسم المستخدم أو كلمة المرور غير صحيحة",
+    "disabled": "هذا الحساب معطل"
+  },
+  "theme": { "light": "فاتح", "dark": "داكن", "auto": "تلقائي" },
+  "notifications": { "title": "الإشعارات", "empty": "لا توجد إشعارات", "clear": "مسح الكل" },
+  "repair": {
+    "title": "الإصلاح",
+    "new": "إصلاح جديد",
+    "status": {
+      "pending": "قيد الانتظار",
+      "in_progress": "جارٍ",
+      "completed": "منجز",
+      "delivered": "تم التسليم",
+      "cancelled": "ملغى"
+    }
+  },
+  "flash": {
+    "title": "فلاش / ديكوداج",
+    "new": "خدمة جديدة",
+    "status": {
+      "pending": "قيد الانتظار",
+      "in_progress": "جارٍ",
+      "completed": "منجز",
+      "cancelled": "ملغى"
+    },
+    "type": {
+      "flash": "فلاش",
+      "decode": "ديكوداج"
+    }
+  },
+  "spareParts": {
+    "title": "قطع الغيار",
+    "new": "قطعة جديدة",
+    "lowStock": "مخزون منخفض",
+    "outOfStock": "نفد المخزون"
+  },
+  "stock": {
+    "title": "المخزون",
+    "value": "قيمة المخزون",
+    "retail": "قيمة البيع",
+    "low": "مخزون منخفض",
+    "out": "نفد المخزون",
+    "total": "إجمالي المنتجات"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "desc": "إعدادات المؤسسة والتفضيلات",
+    "company": "المؤسسة",
+    "companyName": "اسم المؤسسة",
+    "currency": "العملة",
+    "language": "اللغة",
+    "taxPct": "نسبة الضريبة %",
+    "appearance": "المظهر والطباعة",
+    "theme": "المظهر",
+    "printerSize": "حجم الطابعة",
+    "backup": "نسخ احتياطي واستعادة",
+    "export": "تصدير النسخة الاحتياطية",
+    "restore": "استعادة",
+    "backupNote": "يحفظ النسخ الاحتياطي كامل قاعدة البيانات محلياً (JSON). في نسخة Electron سيُصدر ملف SQLite مضغوطاً.",
+    "saved": "تم حفظ الإعدادات",
+    "backupDone": "تم تنزيل النسخة الاحتياطية",
+    "restoreDone": "تمت الاستعادة — سيتم إعادة التحميل",
+    "restoreError": "ملف غير صالح"
+  }
+}
